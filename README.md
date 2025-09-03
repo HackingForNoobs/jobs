@@ -1,14 +1,25 @@
-# Purpose
-This repo is designed to help aspiring IT and Security professionals find work!
+# 🚀 IT & Cybersecurity Job Resource Hub
 
+Curated collection of job posting links designed to help aspiring IT and Security professionals find their next job opportunity.
 
-## Description
-Job listings are separated by government, non-government, and mostly remote.
+The job boards are categorized into four main sections to streamline your search.
 
+---
 
-### Hybrid Listings
-Company | Job Postings Link|
-|---|---|
+### Quick Navigation
+
+* [Hybrid Opportunities](#-hybrid-opportunities)
+* [Government & Cleared Positions](#-government--cleared-positions)
+* [Corporate & Private Sector Roles](#-corporate--private-sector-roles)
+* [Remote-First Opportunities](#-remote-first-opportunities)
+
+---
+
+## 🏢 Hybrid Opportunities
+This section contains companies that often offer a mix of in-office and remote work.
+
+| Company | Job Postings Link |
+| :--- | :--- |
 | AT&T | [Link](https://www.att.jobs/search-jobs/) |
 | CareerBuilder | [Link](https://www.careerbuilder.com/) |
 | Coalfire | [Link](https://www.coalfire.com/careers/) |
@@ -19,11 +30,11 @@ Company | Job Postings Link|
 | L3HARRIS | [Link](https://careers.l3harris.com/search-jobs/) |
 | NinjaJobs | [Link](https://ninjajobs.org/) |
 
+## 🏛️ Government & Cleared Positions
+Primarily features companies and job boards focused on government contracts and positions requiring security clearances.
 
-### Government Listings
-
-Company | Job Postings Link|
-|---|---|
+| Company | Job Postings Link |
+| :--- | :--- |
 | Accenture Federal Services| [Link](https://www.accenture.com/us-en/servicesnew/us-federal-government/mission-careers-search/) |
 | Allegient Defense | [Link](https://allegientdefense.com/careers/) |
 | Boeing | [Link](https://jobs.boeing.com/) |
@@ -54,11 +65,11 @@ Company | Job Postings Link|
 | Vaultes | [Link](https://www.vaultes.com/careers/) |
 | Zermount | [Link](https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=688437F381CDCFD68E53B378D4AD73B8) |
 
+## 💼 Corporate & Private Sector Roles
+A collection of links for non-government and corporate technology and security positions.
 
-### Non-Government Listings
-
-Company | Job Postings Link|
-|---|---|
+| Company | Job Postings Link |
+| :--- | :--- |
 | 5iron | [Link](https://www.5iron.com/careers/) |
 | Accenture | [Link](https://www.accenture.com/us-en/careers/jobsearch?jk=&sb=1&pg=1&vw=1&is_rj=0/) |
 | Addison Group | [Link](https://careers.addisongroup.com/?_gl=1*bdbjpl*_ga*MTczMjcyNTU2Mi4xNjcwMTY5NjUy*_ga_EBWK8242LM*MTY3MDE2OTY1MS4xLjEuMTY3MDE2OTY2My4wLjAuMA..*_ga_WQWNBC9248*MTY3MDE2OTY1MS4xLjEuMTY3MDE2OTY2My4wLjAuMA../) |
@@ -100,11 +111,11 @@ Company | Job Postings Link|
 | UnitedHealth Group | [Link](https://careers.unitedhealthgroup.com/job-search-results/) |
 | Vaco | [Link](https://jobs.vaco.com/?_gl=1*oh3rgl*_ga*MTczMDg4MTY5Ni4xNjY5OTQ3Mzkx*_ga_Y284DQJW44*MTY2OTk0NzM5MS4xLjAuMTY2OTk0NzM5MS42MC4wLjA./) |
 
+## 🌎 Remote-First Opportunities
+Companies and job boards that specialize in or heavily feature fully remote positions.
 
-### Mostly Remote Listings
-
-Company | Job Postings Link|
-|---|---|
+| Company | Job Postings Link |
+| :--- | :--- |
 | 10up | [Link](https://10up.com/careers/) |
 | 4 Day Week | [Link](https://4dayweek.io/) |
 | Ad Hoc | [Link](https://www.adhocteam.us/join/jobs/) |
