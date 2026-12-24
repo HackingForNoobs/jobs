@@ -131,6 +131,7 @@ Companies and job boards that specialize in or heavily feature fully remote posi
 | CryptoJobs | [Link](https://crypto.jobs/?jobs=remote/) |
 | CryptoJobsList | [Link](https://cryptojobslist.com/remote/) |
 | Cryptocurrency Jobs | [Link](https://cryptocurrencyjobs.co/remote/) |
+| CybersecurityJobs.io | [Link](https://cybersecurityjobs.io/) |
 | DataDog | [Link](https://careers.datadoghq.com/) |
 | Daily Remote | [Link](https://dailyremote.com/) |
 | DataRobot | [Link](https://www.datarobot.com/careers/) |
